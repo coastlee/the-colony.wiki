@@ -4,7 +4,7 @@ This page contains the approved content for use in the server that is either 3rd
 
 - [Humblewood Campaign Setting](https://www.dndbeyond.com/sources/hcs)
 - Critical Role Content
- - WARNING: Critical Role Items are not presently allowed
+  - WARNING: Critical Role Items are not presently allowed
 
 ## Approved Upon Request
 
