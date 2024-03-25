@@ -43,6 +43,8 @@ Character's earn downtime at a rate of 1 downtime day per real life day that pas
   - Gain Lore; Learn about monsters, places, things, and more!
 - [Scribing a Spell Scroll](https://www.dndbeyond.com/sources/xgte/downtime-revisited#ScribingaSpellScroll)
   - Make spell scrolls... duh!
+- [Selling a Magic Item](https://www.dndbeyond.com/sources/xgte/downtime-revisited#SellingaMagicItem)
+  - Sell your magical stuff
 - [Training](https://www.dndbeyond.com/sources/xgte/downtime-revisited#Training)
   - Gain proficiency in new languages or tools
 - [Work](https://www.dndbeyond.com/sources/xgte/downtime-revisited#Work)
