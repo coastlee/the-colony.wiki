@@ -1,1 +1,1 @@
-Welcome to the the-colony wiki!
+Welcome to The Colony wiki!
