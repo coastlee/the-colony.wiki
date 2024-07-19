@@ -46,6 +46,8 @@ Engaging in the **Progress Colony** downtime activity can result in one or more 
 
 ### Faction Experience
 
+**Meter Value:** Contributions must reach 20 before any notable progress is made
+
 *Faction Experience is used to increase The Colony's "ability scores", which makes The Colony more durable against threats, helps The Colony roll better, and employ more advanced and powerful assets.*
 
 #### The Roll
@@ -54,6 +56,8 @@ Make an ability check (not a skill check) that you can use to justify your contr
 
 ### Faction Treasure
 
+**Meter Value:** Contributions must reach 10 before any notable progress is made
+
 *Faction Treasure is used to purchase and maintain Colony Assets, which are used by The Colony during Faction Turns to make specific moves.*
 
 #### The Donation
@@ -61,6 +65,8 @@ Make an ability check (not a skill check) that you can use to justify your contr
 Every 100gp counts as one contribution. For every 100gp donated, you receive 100 experience in return.
 
 ### Faction Magic
+
+**Meter Value:** Contributions must reach 50 before any notable progress is made
 
 *Faction Magic is used by The Colony to perform magical feats, discover sources of magic items, make the use and practice of magic ubiquitous, and acquire more potent assets.*
 
@@ -85,6 +91,8 @@ You can donate magic items or downtime currencies (Divine Favors, Contacts, and 
 You gain experience equal to the number of contributions you made \* 100.
 
 ### Faction Projects
+
+**Meter Value:** Required number of contributions vary based on the project.
 
 *There can be many Faction Projects running concurrently. This is where you, as a player, have the chance to make something (an organization, a building, a shrine) concrete in the world. Work with a GM to create a new Faction Project.*
 
