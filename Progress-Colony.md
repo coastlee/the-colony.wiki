@@ -13,18 +13,15 @@ As organizations are typically larger than any one individual, a single week of 
 
 Choose where you want your contributions to go. 
 
-You want to aid in the inner-workings of the organizations that are responsible for generic economic, enlightenment, and military power of The Colony.
-- ***Faction Experience.***
+***Faction Experience.*** You want to aid in the inner-workings of the organizations that are responsible for generic economic, enlightenment, and military power of The Colony.
 
-You want to help bolster the treasure of The Colony.
-- ***Faction Treasure.***
+***Faction Treasure.*** You want to help bolster the treasure of The Colony.
 
-You want to help establish greater arcane literacy in The Colony.
-- ***Faction Magic.***
 
-You want to assist in some miscellaneous, extra-curricular, civil, or construction project, like the construction of roads, specific buildings, worship centers, guilds, or more.
-- ***Faction Projects.***
+***Faction Magic.*** You want to help establish greater arcane literacy in The Colony.
 
+
+***Faction Projects.*** You want to assist in some miscellaneous, extra-curricular, civil, or construction project, like the construction of roads, specific buildings, worship centers, guilds, or more.
 
 ### Complications
 
