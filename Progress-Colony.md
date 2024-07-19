@@ -28,6 +28,15 @@ You want to assist in some miscellaneous, extra-curricular, civil, or constructi
 
 ### Complications
 
+d6 Roll | Complication
+:--: | :--:
+1 | You've stepped on someone's toes who is either trying to accomplish what you are or who is in direct opposition of what you're trying to accomplish. This could potentially lead to a rival!
+2 | A vital part to your operations and workflow has been disrupted. Perhaps the latest quarry shipment hasn't arrived and has been taken up by bandits! You must embark on a quest before you can participate in this downtime activity again.
+3 | One of your ideas The Colony implemented has had detrimental effects and your reputation has been damaged! Try to do something to mitigate those social effects.
+4 | Your efforts are not popular among the merchantfolk.
+5 | Your efforts are not popular among the criminalfolk.
+6 | Your efforts are not popular among the commonfolk.
+
 ## Rewards
 
 Engaging in the **Progress Colony** downtime activity can result in one or more of the following when the full project meter is met:
