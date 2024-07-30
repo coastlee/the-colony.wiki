@@ -52,9 +52,8 @@ Character's earn downtime at a rate of 1 downtime day per real life day that pas
 
 ## Homebrewed
 
-- [WIP - Progress The Colony]()
+- [Progress The Colony](https://github.com/coastlee/the-colony/wiki/Progress-Colony)
   - Goal: Help The Colony expand; build roads to other places, build settlements, bridges, new shopkeepers
-- [WIP - Gathering]()
-  - Goal: Spend the week gathering materials for use in Crafting
-- [WIP - Crafting]()
+- [Crafting](https://5e.tools/variantrules.html#downtime%20activity%3a%20crafting%20an%20item_xge)
   - Goal: Craft items, both mundane and magical
+    - Cost to craft items is slightly modified; to craft an item, you must expend 60% of cost of the item as listed in Sane's Magical Pricing list instead of the static values by rarity presented by XGTE 
